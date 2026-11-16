@@ -1774,6 +1774,12 @@
         "w": 1600,
         "h": 1205,
         "thumb": "images/projects/portraits/016-t.webp"
+      },
+      {
+        "src": "images/projects/portraits/017.webp",
+        "w": 1600,
+        "h": 1242,
+        "thumb": "images/projects/portraits/017-t.webp"
       }
     ]
   },
