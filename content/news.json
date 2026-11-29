@@ -1,5 +1,74 @@
 [
   {
+    "id": "la-forma-interrotta",
+    "date": "2026-12-19",
+    "when": "December 2026",
+    "title": "La forma interrotta — group exhibition",
+    "details": "The Interrupted Form · Galleria Albani, Urbino — 19 December 2026 – 6 January 2027 · Curated by Andrea Carnevali · Opening Saturday 19 December, 6 pm, free entry",
+    "icon": {
+      "src": "images/news/la-forma-interrotta/icon.webp",
+      "w": 476,
+      "h": 644,
+      "thumb": "images/news/la-forma-interrotta/icon-t.webp"
+    },
+    "text": "### The Deconstruction and Reconstruction of Form in Contemporary Art — New Semantics between Urbino, the Marche Region and Border Territories\n\nThe Interrupted Form brings together works by artists who live predominantly in the Marche region. The exhibition takes the fragment as its starting point, not as the remnant of a lost whole, but as an element capable of generating relationships. Each part acquires meaning through its connection with other parts, with emptiness and with the gaze of the observer. The fragment thus becomes a principle of construction and a new unit of meaning. Photography, painting, graphic art and sculpture do not illustrate a shared theme; rather, they explore its possibilities through different languages and processes. What is missing is never definitively reassembled; it continues to operate within the image as an interval, a memory and an expectation.\n\nTo speak of a new semantics of painting in the Marche region does not mean attributing to it a uniform style or an already established regional identity. It means observing how the artists featured in the exhibition transform the ways in which meaning is produced. Landscape is no longer merely a view, the body is no longer merely a figure, material is not a neutral support, and memory is not synonymous with the quotation of the past. Forms and images become devices for establishing relationships: they open themselves to montage, sequencing, cross-pollination between techniques and the perceptual participation of the viewer. Painting extends beyond the canvas while retaining its ability to question colour, surface and gesture. The innovation therefore lies in a fluid, evolving semantics that shifts attention away from the represented object towards the relationships that the artwork brings into view.\n\nUrbino offers a particularly rich and meaningful setting for this exploration. During the fifteenth century, the city attracted artists and scholars from various parts of Italy and Europe, helping to disseminate Renaissance culture. This enduring tradition of cultural exchange finds a contemporary expression in the presence of the Academy of Fine Arts, established in 1967 and committed to experimentation in both teaching and artistic languages. The inscription of Urbino's historic centre on the UNESCO World Heritage List in 1998 further testifies to the international significance of this heritage.\n\nThe exhibition reactivates this vocation from a contemporary perspective, without treating the Renaissance as a model to be replicated. Alongside the Renaissance ideals of proportion and unity, it presents works that foreground process, assemblage and instability, opening a dialogue between different ways of constructing the image. From this perspective, The Interrupted Form becomes part of the broader cultural dialogue promoted by the Marche Regional Government to connect institutions, artists and exhibition spaces, while giving greater visibility to contemporary artistic production. Urbino thus becomes an active interlocutor with the present and a meeting point for diverse artistic practices, rather than merely a monumental backdrop.\n\nGeography further broadens the scope of this discourse. The Marche region stretches from the Apennines to the Adriatic coast and borders Emilia-Romagna, Tuscany, Umbria, Lazio and Abruzzo, as well as the Republic of San Marino. Urbino, situated close to the Umbrian and Tuscan territories and the Montefeltro area, offers a vantage point from which cultural identities emerge as transitional zones rather than closed compartments. The exhibition introduces a plural interpretation of artistic research from the Marche region into Urbino's cultural landscape while also suggesting a field of dialogue with neighbouring areas: an artistic territory shaped by exchanges, differences and affinities, transcending administrative boundaries without erasing them. The reference to borderlands is therefore not merely a geographical addition, but an invitation to read images as forms of passage between landscapes, memories and languages.",
+    "highlight": null,
+    "sections": [
+      {
+        "title": "NFT Artist Portraits — the works on show",
+        "text": "Sara Aliscioni presents three works from her photographic project NFT Artist Portraits, an investigation devoted to leading figures in the international art scene associated with Crypto Art and new digital languages.\n\nThe project stems from the encounter between the artist's photographic vision and the creative identity of the artists portrayed. Created in black and white, the photographs do not simply document their subjects; rather, they interpret their personalities and artistic research through carefully selected settings, designed to evoke and reflect their visual and digital universes.\n\nSara Aliscioni's participation in the exhibition is situated within its broader exploration of the deconstruction and reconstruction of the artwork in the digital age.\n\nIn this context, deconstruction does not concern the physical form of the photographed subject, but rather the system of relationships that has traditionally defined the existence and experience of the artwork. The transition from museum and gallery spaces to digital platforms and NFT marketplaces brings about a profound transformation in the relationship between the artwork, its exhibition space and the viewer.\n\nDetached from its physical context and from the unified experience of the traditional exhibition, the artwork becomes distributed across a multitude of virtual environments, screens and platforms. Its presence fragments, multiplies and emancipates itself from conventional spatial references, giving rise to new modes of perception and interaction.\n\nWithin this process, Aliscioni's photographic work introduces a complementary movement: the reconstruction of artistic identity through portraiture. The artist once again becomes a physical presence, a face and an individual, while the photographic setting restores a visual and conceptual connection with their digital production.\n\nThe three photographs thus become points of connection between two seemingly distant dimensions: the materiality of human presence and the immateriality of the digital artwork. The choice of black and white contributes to this reflection, removing the image from the chromatic and technological redundancy of the digital world and bringing it back to an essential, suspended and timeless dimension.\n\n### Curatorial concept\n\nThrough these three portraits, Sara Aliscioni offers a reflection on the transformation of contemporary art: from its physical placement to its digital dispersal, from the collective experience of the museum to the individual and interconnected experience of online platforms.\n\nDeconstruction disrupts the traditional relationship between artwork and space; reconstruction generates new connections between artist, image and observer.\n\nThe photographs thus bear witness to a cultural as well as technological transformation: not the disappearance of the artwork, but the redefinition of the ways in which it exists, is perceived and acquires meaning.\n\nThe artwork separates itself from the place that has traditionally housed it, disperses throughout digital space and is reassembled within a new network of relationships. The portrait restores the human element to this immaterial universe: the artist.",
+        "poster": null,
+        "images": [
+          {
+            "src": "images/news/la-forma-interrotta/work-1.webp",
+            "w": 1277,
+            "h": 1600,
+            "thumb": "images/news/la-forma-interrotta/work-1-t.webp"
+          },
+          {
+            "src": "images/news/la-forma-interrotta/work-2.webp",
+            "w": 1600,
+            "h": 1166,
+            "thumb": "images/news/la-forma-interrotta/work-2-t.webp"
+          },
+          {
+            "src": "images/news/la-forma-interrotta/work-3.webp",
+            "w": 1600,
+            "h": 1198,
+            "thumb": "images/news/la-forma-interrotta/work-3-t.webp"
+          }
+        ],
+        "links": []
+      },
+      {
+        "title": "ViVArte — Urbino, 24 November 2026",
+        "text": "",
+        "poster": null,
+        "images": [
+          {
+            "src": "images/news/la-forma-interrotta/press-1.webp",
+            "w": 704,
+            "h": 962,
+            "thumb": "images/news/la-forma-interrotta/press-1-t.webp",
+            "caption": "ViVArte, Urbino, 24 November 2026 — article by Andrea Carnevali"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "video": null,
+    "links": [
+      {
+        "label": "Vieni a Urbino — La forma interrotta",
+        "url": "https://www.vieniaurbino.it/events/mostra-la-forma-interrotta/"
+      },
+      {
+        "label": "Urbino ViVArte",
+        "url": "https://urbinovivarte.it/"
+      }
+    ]
+  },
+  {
     "id": "un-mare-di-novecento",
     "date": "2026-10-28",
     "when": "October 2026",
@@ -375,7 +444,7 @@
     "date": "2025-12-01",
     "when": "2025 – 2026",
     "title": "Artefatti (Artifacts)",
-    "details": "Animated short film by Alessandro Bavari and Sara Aliscioni · 2025 · 18:11 min · First Prize for Best Animated Short Film, Rome Creative Contest 2025",
+    "details": "Animated short film by Alessandro Bavari and Sara Aliscioni · 2025 · 18:11 min · First Prize for Best Animated Short Film, Rome Creative Contest 2025 · Honourable Mention, 34th Festival MixBrasil 2026",
     "icon": {
       "src": "images/news/artefatti/icon.webp",
       "w": 725,
@@ -544,6 +613,23 @@
             "url": "https://en.patchlab.pl/artists/alessandro-bavari-sara-aliscioni/"
           }
         ]
+      },
+      {
+        "title": "34th Festival MixBrasil — São Paulo, November 2026",
+        "text": "### Honourable Mention — Queer.IA category\n\nArtefacts, an audiovisual work by Alessandro Bavari and Sara Aliscioni, received an Honourable Mention in the Queer.IA – Coelho de Prata category at the 34th edition of the Festival MixBrasil de Cultura da Diversidade, one of Latin America's most important international events celebrating LGBTQIA+ culture and artistic expression.\n\nCreated in 2025 and running 18 minutes, Artefacts is a metaphysical meditation on identity, the relationship between being and appearing, and the illusion of visibility as an indispensable condition of existence.\n\nThrough a black-and-white visual universe populated by surreal figures, fragmented bodies, gleaming masks and artificial geometries, the work stages a dimension suspended between reality and simulation. Its protagonists, the Artefacts, are hedonistic and narcissistic beings who exist only through the gaze of others: they manifest themselves, shine and survive for as long as they are observed, desired and acknowledged. Alongside them move the Anonymous, deprived of light and identity, and the Invisible, creatures who preserve an authentic inner luminosity, independent of external recognition.\n\nThe work explores contemporary image culture, drawing on Jean Baudrillard's ideas of simulacra and hyperreality, in which representation ultimately replaces reality and becomes a producer of meaning in its own right. Within this framework, identity emerges as a fragile construct, continuously shaped and sustained by visibility and by the perception of others.\n\nSara Aliscioni's text and Alessandro Bavari's audiovisual research give rise to a symbolic and archetypal universe, poised between metaphysical imagery, post-human aesthetics and visual experimentation, where technology becomes a tool for aesthetic and philosophical investigation.\n\nThe recognition at Festival MixBrasil represents an important acknowledgement of the artistic value and evocative power of a work that, through contemporary audiovisual language, explores the contradictions of identity, perception and existence in the age of representation.\n\nScreened in the Queer.IA competition on 13 November (Spcine CCSP Lima Barreto) and 19 November 2026 (Complexo Cultural Oswald de Andrade), São Paulo.",
+        "poster": {
+          "src": "images/news/artefatti/mixbrasil-poster.webp",
+          "w": 894,
+          "h": 1118,
+          "thumb": "images/news/artefatti/mixbrasil-poster-t.webp"
+        },
+        "images": [],
+        "links": [
+          {
+            "label": "Festival MixBrasil — Artefatos",
+            "url": "https://2026.mixbrasil.org.br/competitiva-ia-corpos-codigos/artefatos/"
+          }
+        ]
       }
     ],
     "video": null,
@@ -555,6 +641,10 @@
       {
         "label": "Patchlab Digital Art Festival",
         "url": "https://en.patchlab.pl/artists/alessandro-bavari-sara-aliscioni/"
+      },
+      {
+        "label": "Festival MixBrasil — Artefatos",
+        "url": "https://2026.mixbrasil.org.br/competitiva-ia-corpos-codigos/artefatos/"
       }
     ]
   },
