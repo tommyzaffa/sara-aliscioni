@@ -7,8 +7,8 @@
     "details": "The Interrupted Form · Galleria Albani, Urbino — 19 December 2026 – 6 January 2027 · Curated by Andrea Carnevali · Opening Saturday 19 December, 6 pm, free entry",
     "icon": {
       "src": "images/news/la-forma-interrotta/icon.webp",
-      "w": 476,
-      "h": 644,
+      "w": 844,
+      "h": 1200,
       "thumb": "images/news/la-forma-interrotta/icon-t.webp"
     },
     "text": "### The Deconstruction and Reconstruction of Form in Contemporary Art — New Semantics between Urbino, the Marche Region and Border Territories\n\nThe Interrupted Form brings together works by artists who live predominantly in the Marche region. The exhibition takes the fragment as its starting point, not as the remnant of a lost whole, but as an element capable of generating relationships. Each part acquires meaning through its connection with other parts, with emptiness and with the gaze of the observer. The fragment thus becomes a principle of construction and a new unit of meaning. Photography, painting, graphic art and sculpture do not illustrate a shared theme; rather, they explore its possibilities through different languages and processes. What is missing is never definitively reassembled; it continues to operate within the image as an interval, a memory and an expectation.\n\nTo speak of a new semantics of painting in the Marche region does not mean attributing to it a uniform style or an already established regional identity. It means observing how the artists featured in the exhibition transform the ways in which meaning is produced. Landscape is no longer merely a view, the body is no longer merely a figure, material is not a neutral support, and memory is not synonymous with the quotation of the past. Forms and images become devices for establishing relationships: they open themselves to montage, sequencing, cross-pollination between techniques and the perceptual participation of the viewer. Painting extends beyond the canvas while retaining its ability to question colour, surface and gesture. The innovation therefore lies in a fluid, evolving semantics that shifts attention away from the represented object towards the relationships that the artwork brings into view.\n\nUrbino offers a particularly rich and meaningful setting for this exploration. During the fifteenth century, the city attracted artists and scholars from various parts of Italy and Europe, helping to disseminate Renaissance culture. This enduring tradition of cultural exchange finds a contemporary expression in the presence of the Academy of Fine Arts, established in 1967 and committed to experimentation in both teaching and artistic languages. The inscription of Urbino's historic centre on the UNESCO World Heritage List in 1998 further testifies to the international significance of this heritage.\n\nThe exhibition reactivates this vocation from a contemporary perspective, without treating the Renaissance as a model to be replicated. Alongside the Renaissance ideals of proportion and unity, it presents works that foreground process, assemblage and instability, opening a dialogue between different ways of constructing the image. From this perspective, The Interrupted Form becomes part of the broader cultural dialogue promoted by the Marche Regional Government to connect institutions, artists and exhibition spaces, while giving greater visibility to contemporary artistic production. Urbino thus becomes an active interlocutor with the present and a meeting point for diverse artistic practices, rather than merely a monumental backdrop.\n\nGeography further broadens the scope of this discourse. The Marche region stretches from the Apennines to the Adriatic coast and borders Emilia-Romagna, Tuscany, Umbria, Lazio and Abruzzo, as well as the Republic of San Marino. Urbino, situated close to the Umbrian and Tuscan territories and the Montefeltro area, offers a vantage point from which cultural identities emerge as transitional zones rather than closed compartments. The exhibition introduces a plural interpretation of artistic research from the Marche region into Urbino's cultural landscape while also suggesting a field of dialogue with neighbouring areas: an artistic territory shaped by exchanges, differences and affinities, transcending administrative boundaries without erasing them. The reference to borderlands is therefore not merely a geographical addition, but an invitation to read images as forms of passage between landscapes, memories and languages.",
@@ -38,7 +38,12 @@
             "thumb": "images/news/la-forma-interrotta/work-3-t.webp"
           }
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Video — NFT Artist Portraits di Sara Aliscioni (Urbino ViVArte, YouTube)",
+            "url": "https://www.youtube.com/watch?v=vuDhrCyl_Nk"
+          }
+        ]
       },
       {
         "title": "ViVArte — Urbino, 24 November 2026",
@@ -58,6 +63,10 @@
     ],
     "video": null,
     "links": [
+      {
+        "label": "Video — NFT Artist Portraits di Sara Aliscioni (Urbino ViVArte, YouTube)",
+        "url": "https://www.youtube.com/watch?v=vuDhrCyl_Nk"
+      },
       {
         "label": "Vieni a Urbino — La forma interrotta",
         "url": "https://www.vieniaurbino.it/events/mostra-la-forma-interrotta/"
