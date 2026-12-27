@@ -639,6 +639,72 @@
             "url": "https://2026.mixbrasil.org.br/competitiva-ia-corpos-codigos/artefatos/"
           }
         ]
+      },
+      {
+        "title": "M.AI International AI Short Film Festival — Cagliari, December 2026",
+        "text": "### Synopsis\n\nArtefatti explores the unstable boundary between reality and representation, between what exists and what is constructed through images. The film investigates the relationship between sign and image, questioning how the sign does not merely describe reality, but can precede it, anticipate it, and shape the way it is perceived.\n\nThrough the creation and transformation of bodies, forms, and visual environments, the work constructs a universe in which the artificial acquires substance while the natural loses its apparent certainty. The image thus becomes a generative device, capable of producing reality rather than simply representing it.\n\nWithin the realm of hyperreality, the boundary between being and appearing dissolves: what we see is no longer necessarily the reproduction of something that exists, but can become the very model through which we interpret the world.\n\nCreated through a creative dialogue between Alessandro Bavari and Sara Aliscioni, Artefatti explores the possibilities of artificial intelligence as both an expressive language and a tool for artistic research, challenging established notions of authorship, identity, and the construction of the imaginary.\n\n### The festival\n\nThe M.AI – International AI Short Film Festival took place from December 18 to 20, 2026, at Sa Manifattura in Cagliari, Italy. Directed by Graziano Di Paola, with Carolina Melis as Artistic Director, the festival brought together experimental cinema, art, and artificial intelligence through film screenings, meetings with filmmakers, and opportunities for discussion and exploration.\n\nThe presentation of Artefatti took place during the Artists' Meeting on December 19, featuring Alessandro Bavari and Sara Aliscioni.\n\nOn December 20 a second meeting with the artists accompanied the screening of Artefatti together with Chronicles from the Sea and Raw 4 by Alessandro Bavari.",
+        "poster": {
+          "src": "images/news/artefatti/cagliari-poster.webp",
+          "w": 872,
+          "h": 1090,
+          "thumb": "images/news/artefatti/cagliari-poster-t.webp"
+        },
+        "images": [
+          {
+            "src": "images/news/artefatti-cagliari/001.webp",
+            "w": 1600,
+            "h": 1069,
+            "thumb": "images/news/artefatti-cagliari/001-t.webp",
+            "caption": "Meet the artist — 19 December 2026"
+          },
+          {
+            "src": "images/news/artefatti-cagliari/002.webp",
+            "w": 1600,
+            "h": 1033,
+            "thumb": "images/news/artefatti-cagliari/002-t.webp",
+            "caption": "Meet the artist — 19 December 2026"
+          },
+          {
+            "src": "images/news/artefatti-cagliari/003.webp",
+            "w": 1600,
+            "h": 1069,
+            "thumb": "images/news/artefatti-cagliari/003-t.webp",
+            "caption": "Screening of Artefatti"
+          },
+          {
+            "src": "images/news/artefatti-cagliari/004.webp",
+            "w": 828,
+            "h": 659,
+            "thumb": "images/news/artefatti-cagliari/004-t.webp"
+          },
+          {
+            "src": "images/news/artefatti-cagliari/005.webp",
+            "w": 1543,
+            "h": 1600,
+            "thumb": "images/news/artefatti-cagliari/005-t.webp"
+          },
+          {
+            "src": "images/news/artefatti-cagliari/006.webp",
+            "w": 658,
+            "h": 823,
+            "thumb": "images/news/artefatti-cagliari/006-t.webp",
+            "caption": "Festival programme"
+          }
+        ],
+        "links": [
+          {
+            "label": "M.AI Festival — official website",
+            "url": "https://www.maifestival.org/it/"
+          },
+          {
+            "label": "Acting News — M.AI, a Cagliari i corti con l’IA",
+            "url": "https://www.actingnews.it/articolo.cfm?id_articoli=2136917898"
+          },
+          {
+            "label": "CagliariToday — Dalla mano all’algoritmo: a Sa Manifattura debutta il festival del cinema AI",
+            "url": "https://www.cagliaritoday.it/attualita/sa-manifattura-festival-cinema-ai.html"
+          }
+        ]
       }
     ],
     "video": null,
@@ -654,6 +720,10 @@
       {
         "label": "Festival MixBrasil — Artefatos",
         "url": "https://2026.mixbrasil.org.br/competitiva-ia-corpos-codigos/artefatos/"
+      },
+      {
+        "label": "M.AI International AI Short Film Festival",
+        "url": "https://www.maifestival.org/it/"
       }
     ]
   },
